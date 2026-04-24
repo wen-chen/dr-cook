@@ -1,5 +1,7 @@
 # Dr. Cook — Research Intelligence Skill Suite
 
+[Try it online](https://socialistic.ai/dr-cook-019fdf?utm_source=github_readme&utm_campaign=koc_skill_creator&utm_content=hyperlink)
+
 [简体中文](README.zh-CN.md) | English
 
 A modular AI skill suite for academic researchers, built for [Claude Code](https://claude.ai/code). Dr. Cook covers the full research lifecycle — from literature review and gap analysis through manuscript writing, peer review, bioinformatics analysis, and grant applications — with particular depth in TCM (Traditional Chinese Medicine) and Chinese-language academic contexts.
